@@ -1,7 +1,10 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
+import dotenv from "dotenv";
+dotenv.config();
+
 
 // 🔐 Replace with your actual API key
-const genAI = new GoogleGenerativeAI("AIzaSyDAI4wqLhAScKjbEP0hfDe0QKibC-jJn1k");
+const genAI = new GoogleGenerativeAI("GEMINI_API_KEY");
 
 export const handleChat = async (req, res) => {
   const userMessage = req.body.message;
